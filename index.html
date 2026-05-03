@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jason Wang – Integration Engineer at Ericsson. ETCP Cloud Associate certified.">
+  <title>Jason Wang | Integration Engineer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="hero">
+      <h1>Hi, I'm Jason Wang 👋</h1>
+      <p class="subtitle">Integration Engineer @ <strong>Ericsson</strong></p>
+      <p class="tagline">Delivering and integrating telecom solutions that connect the world.</p>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener" title="LinkedIn"><img
+            src="assets/linkedin-logo.webp" alt="LinkedIn" class="social-icon"></a>
+        <a href="https://github.com/jasonthehung" target="_blank" rel="noopener" title="GitHub"><img
+            src="assets/github-logo.svg" alt="GitHub" class="social-icon"></a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm an Integration Engineer at <strong>Ericsson</strong>, where I work on
+        deploying, integrating, and validating telecom network solutions. I enjoy
+        solving complex technical challenges and collaborating with cross-functional
+        teams to deliver reliable systems at scale.
+      </p>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025/07 – Present</div>
+          <div class="card">
+            <div class="card-header">
+              <img src="assets/ericsson-logo.png" alt="Ericsson Logo" class="company-logo">
+              <div>
+                <h3>Integration Engineer</h3>
+                <p class="meta">Ericsson</p>
+              </div>
+            </div>
+            <ul>
+              <li>Operated and integrated enterprise software platforms in production environments. </li>
+              <li>Demonstrating knowledge of cloud infrastructure, virtualization, and platform architecture.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024/07 – 2025/04</div>
+          <div class="card">
+            <div class="card-header">
+              <img src="assets/auo-logo.png" alt="AUO Logo" class="company-logo">
+              <div>
+                <h3>Senior Engineer</h3>
+                <p class="meta">AUO Corporation</p>
+              </div>
+            </div>
+            <ul>
+              <li>Independently architected and built an end-to-end launcher platform, improving deployment speed by 50%
+                and reducing maintenance effort by 40%.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023/09 – 2024/06</div>
+          <div class="card">
+            <div class="card-header">
+              <img src="assets/uppsala-logo.jpg" alt="Uppsala University Logo" class="company-logo">
+              <div>
+                <h3>Uppsala University</h3>
+                <p class="meta">Master's Degree · Computer Science</p>
+              </div>
+            </div>
+            <ul>
+              <li>Vice President of Taiwanese in Uppsala Alumni Student Association</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021/09 – 2024/06</div>
+          <div class="card">
+            <div class="card-header">
+              <img src="assets/ntnu-logo.png" alt="NTNU Logo" class="company-logo">
+              <div>
+                <h3>National Taiwan Normal University</h3>
+                <p class="meta">Master's Degree · Computer Science and Information Engineering</p>
+              </div>
+            </div>
+            <ul>
+              <li>Research focus on Blockchain technology</li>
+              <li>Grade: GPA 3.97 / 4.3</li>
+              <li>Served as Teaching Assistant</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2015/09 – 2019/06</div>
+          <div class="card">
+            <div class="card-header">
+              <img src="assets/pu-logo.png" alt="Providence University Logo" class="company-logo">
+              <div>
+                <h3>Providence University</h3>
+                <p class="meta">Bachelor's Degree · Computer Science and Information Engineering</p>
+              </div>
+            </div>
+            <ul>
+              <li>Captain of Providence University Saints Sheep eSports Team</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="card cert-card">
+        <h3>Ericsson Certified Associate - Ericsson Cloud</h3>
+        <p> Understanding of cloud architecture, technologies, functionalities, and Ericsson Cloud System.</p>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jason Wang. All rights reserved.</p>
+  </footer>
+
+  <script>
+    window.history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+
+    // Collect all animatable elements in DOM order
+    const items = document.querySelectorAll('section, .timeline-item, .card.cert-card, footer');
+    const delay = 0.15; // seconds between each element
+
+    items.forEach((el, i) => {
+      el.classList.add('fade-in');
+      el.style.setProperty('--delay', `${i * delay}s`);
+    });
+
+    // Trigger all animations after a tiny paint delay
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        items.forEach(el => el.classList.add('visible'));
+      });
+    });
+  </script>
+</body>
+
+</html>
